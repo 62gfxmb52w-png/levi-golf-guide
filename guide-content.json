@@ -16,30 +16,30 @@
   {
     "id": "start",
     "fi": "2. Simulaattorin käynnistäminen",
-    "bodyFi": "Paina iPadin vihreää Käynnistä simulaattori -painiketta kerran. Odota, kunnes GSPro avautuu. Käynnistyminen kestää yleensä noin minuutin.\n\nValitse pelimuoto Pelikuva-välilehdellä tai hiirellä GSProssa. Voit valmistella kierroksen myös Omat valikot -painikkeesta. Älä muuta tietokoneen näyttöasetuksia.",
+    "bodyFi": "Paina iPadista Käynnistä simulaattori kerran. Odota, että GSPron päävalikko avautuu ja yhteydet ovat valmiina. Käynnistys kestää yleensä noin minuutin.\n\nAvaa Laitehallinta. Valitse kierrosta varten Luo peli tai harjoittelua varten Harjoittelu. Avaa ohjeet yläpalkin kysymysmerkistä. Jätä tietokoneen näyttöasetukset ennalleen.",
     "en": "Starting the simulator",
-    "bodyEn": "Tap the green start button on the iPad once. Wait for GSPro to open, usually about a minute. Choose a mode in Game view or use the mouse in GSPro. You can also prepare a round in Player menus. Leave the computer’s display settings unchanged."
+    "bodyEn": "Tap Start simulator once on the iPad. Wait for the GSPro main menu and the connections to be ready. This usually takes about a minute.\n\nIn Device Management, choose Create game for a round or Practice for training. Tap the question mark at the top for help. Leave the computer’s display settings unchanged."
   },
   {
     "id": "player",
     "fi": "3. Playerin käyttö iPadilla",
-    "bodyFi": "• Laitehallinta näyttää äänten, kameroiden ja näyttöjen säädöt. Pelaamaan avaa Pelikuvan.\n• Pikaohjaus sisältää mailavalinnan, tähtäyksen ja pelitoimintoja. Napauta samaa toimintoa uudelleen sulkeaksesi sen.\n• Pelikuva näyttää GSPron. Pelin aikana voit vaihtaa mailaa, käyttää Pikakomentoja ja kohdistaa lyöntiä kartalla. Lopeta kartan ohjaus painamalla Valmis.\n\nVaihda näkymää yläreunan välilehdillä tai nuolilla. Avaa ohjeet kysymysmerkistä tai Ohjekeskuksesta. Palaa ohjaimeen painamalla Sulje. Pelkän valikon sulkeminen ei lopeta kierrosta.\n\nFINDING BALL tarkoittaa, että tunnistin etsii palloa. Odota READY-ääntä ja varmista, että lyöntialue on vapaa.",
+    "bodyFi": "• Laitehallinta avaa pelin ja harjoittelun valinnat. Täällä voit myös säätää ääniä sekä kameroiden ja näyttöjen näkyvyyttä.\n• Pikaohjaus sisältää mailavalinnan, tähtäyksen ja pelitoiminnot.\n• Pelikuva näyttää GSPron. Valitse maila alareunasta ja suuntaa lyönti nuolilla tai kartalta. Palaa kartalta painamalla Valmis.\n\nPikakomennoista löydät esimerkiksi etäisyysmittarin ja tuloskortin. Sulje piilottaa painikkeet. Vain Lopeta ja vahvistus päättävät pelin.\n\nFINDING BALL tarkoittaa, että tunnistin etsii palloa. Odota READY-ääntä ja varmista, että lyöntialue on vapaa.",
     "en": "3. Using Player on the iPad",
-    "bodyEn": "Device Management contains audio, camera and display controls. Play opens Game view. Use Quick controls to select clubs and aim. Tap a toggle again to close it. During play you can use the club row, shortcuts and map in Game view. Tap Done to finish adjusting your aim on the map.\n\nUse the tabs or arrows at the top to change views. Open help with ? or Help and return with Close. Closing a menu leaves your round running.\n\nFINDING BALL means the sensor is looking for the ball. Wait for READY and keep the swing area clear."
+    "bodyEn": "• Device Management lets you set up a round or practice, adjust the sound and show or hide the camera feeds and screens.\n• Quick controls lets you select a club, aim and use game commands.\n• Game view shows GSPro. Choose a club at the bottom and aim with the arrows or on the map. Tap Done to leave the map.\n\nOpen the shortcuts for the range finder or scorecard. Close hides the shortcuts. To end the session, tap End and confirm.\n\nFINDING BALL means the sensor is looking for the ball. Wait for the READY sound and check that the hitting area is clear."
   },
   {
     "id": "menus",
-    "fi": "4. Valikot, pelaajat ja kenttä",
-    "bodyFi": "Avaa GSPron päävalikko tai kenttävalinta. Valitse Laitehallinnasta Omat valikot. Valitse kenttä, hae 1–4 pelaajaa nimellä ja valitse reiät. Paina Valmistele kierros. Tarkista asetukset ja käynnistä kierros lopuksi GSProssa. Sulje sulkee valikon. Jo aloitettu valmistelu voi jatkua.\n\nVoit tehdä valinnat myös suoraan Pelikuvassa. Vieritä listaa yhdellä sormella. Suurenna kahdella sormella ja nipistä takaisin. Napauta ensin tekstikenttää. Jos näppäimistö ei avaudu, paina Kirjoita. Paina lopuksi Valmis.",
-    "en": "4. Menus, players and course",
-    "bodyEn": "Open the GSPro main menu or course list. In Device Management, open Player menus. Choose the course, find 1–4 players by name and select the holes. Tap Set up round. Check the settings and start the round in GSPro. Closing the menu does not cancel a setup already in progress.\n\nYou can also use GSPro directly in Game view. Swipe with one finger to scroll and pinch with two to zoom. Tap a text field. If the keyboard stays closed, tap Type. Finish with Done."
+    "fi": "4. Luo peli tai aloita harjoittelu",
+    "bodyFi": "Kierros\n1. Valitse Laitehallinta → Luo peli.\n2. Hae kenttä ja valitse se. Kirjoita pelaajan nimen alku ja valitse oikea nimi listasta. Lisää tarvittaessa muut pelaajat, yhteensä 1–4.\n3. Valitse reiät ja tarkista kierrosasetukset. Paina Pelaa kerran. Odota, että Pelikuva avautuu.\n\nHarjoittelu\nValitse Laitehallinta → Harjoittelu. Range avaa harjoitusalueen. Kenttäharjoituksessa valitset kentän ja asetukset ennen kuin painat Pelaa.\n\nJos pelaajaa ei löydy, tarkista kirjoitusasu. Valitse olemassa oleva nimi tarvittaessa hiirellä GSProssa. Luo uusi pelaaja vain, jos nimeä ei ole listassa.\n\nVoit käyttää GSPron valikoita myös Pelikuvassa. Vieritä yhdellä sormella ja suurenna kahdella. Napauta tekstikenttää. Jos näppäimistö ei avaudu, paina Kirjoita.",
+    "en": "4. Create a game or start practice",
+    "bodyEn": "Round\n1. Choose Device Management → Create game.\n2. Find and select a course. Start typing a player’s name and select it from the list. Add up to four players in total.\n3. Select the holes and check the round settings. Tap Play once. Wait for Game view to open.\n\nPractice\nChoose Device Management → Practice. Select Range to open the driving range. For On-course practice, select a course and check the settings before tapping Play.\n\nIf a name is missing, check the spelling. Use the mouse to select an existing name in GSPro if necessary. Only create a new player if the name is missing from the list.\n\nYou can also use GSPro menus in Game view. Scroll with one finger and zoom with two. Tap a text field. If the keyboard stays closed, tap Type."
   },
   {
     "id": "sound",
-    "fi": "5. Äänet ja oma musiikki",
-    "bodyFi": "Säädä GSPron peliääniä ja ProTee Labsin ääniä erikseen iPadin Laitehallinnassa. Pidä READY-ääni kuuluvissa.\n\nOma musiikki pelin aikana\n1. Liity puhelimella LeviGolf_Guest-verkkoon ja kirjaudu My Levi Golfiin hyväksytyllä tunnuksella.\n2. Avaa Musiikki ja valitse AirPlay tai Spotify. Spotify edellyttää Premium-tilausta.\n3. Valitse puhelimen AirPlay- tai Spotifyn laitevalikosta täsmälleen sovelluksen näyttämä Levi Golf -laite. Aloita toisto 90 sekunnin kuluessa.\n4. Säädä musiikin voimakkuutta puhelimesta tai Playeristä. Lopeta valitsemalla Katkaise yhteys.\n\nYhteys kestää enintään kaksi tuntia. Viiden minuutin tauko voi katkaista sen. Voit aloittaa uuden yhteyden itse.",
-    "en": "5. Sound and personal music",
-    "bodyEn": "Adjust GSPro and ProTee Labs separately in Device Management. Keep the READY sound audible.\n\nFor personal music during play, connect your phone to LeviGolf_Guest and sign in to My Levi Golf with an approved account. Open Music, select AirPlay or Spotify Premium and choose the exact Levi Golf device shown in the app from your phone’s AirPlay or Spotify device list. Start playback within 90 seconds.\n\nAdjust volume on your phone or in Player. Choose Disconnect when finished. Each connection lasts up to two hours. Five minutes of silence may end it. You can reconnect yourself."
+    "fi": "5. Peliäänet ja READY-ääni",
+    "bodyFi": "Säädä GSPron peliääniä ja ProTee Labsin READY-ääntä erikseen Laitehallinnassa. Vedä liukusäädintä ja nosta sormi, kun voimakkuus on sopiva. Pidä READY-ääni kuuluvissa.\n\nJos ääni puuttuu, tarkista kyseisen säätimen vierestä, onko ääni mykistetty. Poista mykistys napauttamalla painiketta.",
+    "en": "5. Game sounds and the READY sound",
+    "bodyEn": "In Device Management, adjust GSPro game sounds and the ProTee Labs READY sound separately. Drag a slider and lift your finger to set the volume. Keep the READY sound audible.\n\nIf you cannot hear a sound, check the button next to its slider. Tap it to unmute."
   },
   {
     "id": "cameras",
@@ -93,9 +93,9 @@
   {
     "id": "stop",
     "fi": "13. Pelivuoron päättäminen",
-    "bodyFi": "1. Jos käytät My Levi Golfia, päätä mahdollinen lyöntien tallennus ja katkaise musiikki.\n2. Valitse GSProssa End Round ja vahvista. Voit myös käyttää Playerin ⋯-valikon Lopeta kierros -toimintoa. Varmista GSProsta, että kierros päättyi.\n3. Siirry Laitehallintaan ja paina Valmiustila. Vahvista ja odota vihreää käynnistyspainiketta. Älä sammuta tietokonetta virtapainikkeesta.",
+    "bodyFi": "1. Avaa Pelikuva. Paina vasemman ylänurkan Lopeta-painiketta ja vahvista. Sama painike päättää kierroksen ja harjoituksen.\n2. Odota, että GSPro palaa päävalikkoon. Jos jatkat pelaamista, valitse Laitehallinnasta Luo peli tai Harjoittelu.\n3. Vuoron päättyessä paina Laitehallinnassa Valmiustila ja vahvista. Odota käynnistysnäkymää. Jätä tietokone päälle ja palauta välineet paikoilleen.\n4. Voit antaa palautetta iPadin käynnistysnäkymässä.",
     "en": "Ending your session",
-    "bodyEn": "Finish any shot recording and disconnect music in My Levi Golf. Select End Round in GSPro and confirm, or use End round from the ⋯ menu in Player. Check that the round has ended in GSPro. Then open Device Management, choose Standby, confirm and wait for the green start button. Do not switch off the computer."
+    "bodyEn": "1. Open Game view. Tap End in the top left corner and confirm. The same button ends a round or practice.\n2. Wait for the GSPro main menu. To continue, choose Create game or Practice in Device Management.\n3. At the end of your slot, choose Standby in Device Management and confirm. Wait for the start screen. Leave the computer on and put the equipment away.\n4. You can leave feedback on the iPad start screen."
   },
   {
     "id": "remember",
