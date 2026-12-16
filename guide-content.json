@@ -1,72 +1,107 @@
 [
-    {
-        "id":  "intro",
-        "fi":  "Tervetuloa pelaamaan!",
-        "bodyFi":  "Simulaattorikausi käynnistyy, ja laitteisto on pääosin käyttövalmiina. Viimeisiä säätöjä ja parannuksia tehdään vielä kauden alussa.\n\nJotta simulaattori pysyy kunnossa ja kaikkien käytettävissä, jokaisen pelaajan tulee noudattaa seuraavia ohjeita."
-    },
-    {
-        "id":  "balls",
-        "fi":  "1. Pallot ja lyöntikangas – erityisen tärkeää!",
-        "bodyFi":  "Merkityillä golfpalloilla pelaaminen on ehdottomasti kielletty!\n\n• Älä käytä palloja, joissa on tussilla tehtyjä merkintöjä. Muste tarttuu lyöntikankaaseen pysyvästi.\n• Älä käytä vanhoja, kuluneita tai likaisia golfpalloja. Ne kuluttavat lyöntikangasta huomattavasti.\n• Käytä puhtaita, hyväkuntoisia ja mieluiten uusia golfpalloja.\n• Vaihda pallot riittävän usein, sillä simulaattorikäyttö kuluttaa myös niitä.\n• Varmista, että mailojen lavat ovat puhtaat.\n\nJos lyöntikangas rikkoutuu, simulaattori joudutaan sulkemaan kaikilta vähintään viikoksi, kunnes uusi kangas saadaan toimitettua ja asennettua."
-    },
-    {
-        "id":  "start",
-        "fi":  "2. Simulaattorin käynnistäminen",
-        "bodyFi":  "Paina iPadin näytöllä näkyvää vihreää käynnistyspainiketta.\n• Käynnistyminen kestää yleensä noin minuutin. Odota, kunnes pelitila avautuu. Älä paina käynnistyspainiketta uudelleen odotuksen aikana.\n• Ikkunoita ei tarvitse pienentää eikä pikkunäyttöjen asetuksia muuttaa.\n• Peliasetukset valitaan hiirellä suurelta näyttökankaalta. Valitse pelimuoto, kenttä ja pelaajat GSProssa.\n• Hiiren osoittimen saa suurelle näytölle liikuttamalla sitä vasemmanpuoleiselta pikkunäytöltä vasemmalle.\n\nÄlä muuta tietokoneen näyttöasetuksia tai laitteiston perusasetuksia."
-    },
-    {
-        "id":  "player",
-        "fi":  "3. Uusi Player – pelin ohjaaminen iPadilla",
-        "bodyFi":  "Laitehallinta: säädä ääniä, kameroita ja näyttöjä.\n\nGSPro: valitse Pikaohjaus tai Pelikuva. Pikaohjauksessa voit vaihtaa mailaa ja tähtäyssuuntaa. Pelikuva näyttää pelin iPadilla. Voit valita mailan, suurentaa kartan, vaihtaa kätisyyttä ja näyttää viheriöruudukon.\n\nGSPro LINK kertoo peliyhteydestä. FINDING BALL tarkoittaa pallon etsimistä. Odota valmiutta ennen lyöntiä.\n\nLopeta kierros painamalla playeristä punaista valmiustila näppäintä"
-    },
-    {
-        "id":  "sound",
-        "fi":  "5. Äänenvoimakkuuden säätäminen",
-        "bodyFi":  "Valitse iPadilla Laitehallinta.\nSimulaattorin ääniä säädetään iPadilla.\n• GSPro (peliäänet) ja ProTee Labs (mm. READY-ääni) ovat erikseen säädettävissä liukusäätimillä ja mykistyspainikkeilla.\n• Jos säädin odottaa ääni-istuntoa, asetus ei välttämättä vaikuta heti.\n• Jos iPad ei reagoi, odota yhteyden palautumista. Jos ongelma jatkuu, ilmoita ylläpidolle."
-    },
-    {
-        "id":  "cameras",
-        "fi":  "6. Swingikamerat ja pikkunäytöt",
-        "bodyFi":  "Valitse iPadilla Laitehallinta.\nSimulaattorissa on swingikamerat lyöntien tarkastelua varten.\n• Piilota tai palauta swingivideot iPadin Swing-kamerat-painikkeella. USB-johtoja ei tarvitse irrottaa tätä varten.\n• Pikkunäytöt-painikkeella voit pimentää tai palauttaa pikkunäytöt. Palauta näytöt -painike palauttaa näyttöjen normaalin näkyvyyden.\n• Jos videokuvaa ei näy, tarkista ensin USB-liitännät. Tarkista videoikkunan hammasrataskuvakkeesta, että oikea kamera on valittu. Kameran tunnisteena näkyy numerosarja.\n• Sivukameran voi siirtää lyöntipaikan toiselle puolelle irrottamalla johdon ja kytkemällä kameran toisella puolella olevaan jatkojohtoon.\n\nSwingivideo toistuu oletuksena yhdeksän kertaa, minkä jälkeen se poistuu näytöltä."
-    },
-    {
-        "id":  "safety",
-        "fi":  "7. Pelaaminen ja turvallisuus",
-        "bodyFi":  "Jokainen pelaa omalla vastuullaan.\n• Varmista ennen lyöntiä, ettei kukaan ole liian lähellä lyöntipaikkaa.\n• Huolehdi, että lyöntisuunta on turvallinen.\n• Älä lyö palloa tarkoituksella muualle kuin lyöntikankaaseen.\n• Odota lyöntitunnistimen valmiutta ennen lyöntiä.\n• Pelaaja voi joutua korvaamaan aiheuttamansa vahingon, esimerkiksi rikkoutuneen ikkunan, jos vahinko johtuu huolimattomuudesta tai ohjeiden vastaisesta toiminnasta.\n• Ilmoita havaitsemistasi vioista ja vahingoista viipymättä."
-    },
-    {
-        "id":  "rights",
-        "fi":  "8. Pelioikeus on henkilökohtainen",
-        "bodyFi":  "Simulaattorin pelioikeutta ei saa lainata eikä luovuttaa toiselle henkilölle.\n• Pelioikeuden haltijan on oltava itse paikalla pelioikeutta käytettäessä.\n• Pelioikeuden haltija vastaa siitä, että hänen mukanaan pelaavat henkilöt noudattavat sääntöjä.\n• Perhe- tai yrityspelioikeuksia ei ole tällä hetkellä käytössä.\n• Mahdollisia erillisiä perhe- ja yrityspelioikeuksia, joissa käyttöoikeus myönnettäisiin nimetyille henkilöille, voidaan harkita myöhemmin.\n• Pelioikeuden väärinkäyttö johtaa pelioikeuden poistamiseen."
-    },
-    {
-        "id":  "clean",
-        "fi":  "9. Siisteys ja tilojen käyttö",
-        "bodyFi":  "Jokainen siivoaa omat jälkensä!\n• Vie roskat roskakoreihin.\n• Pyyhi pöydiltä murut, juomaroiskeet ja muut sotkut.\n• Siivousliina löytyy WC-tiloista.\n• Käytettävissä on myös harja sekä tarvittaessa imuri.\n• Jätä tila seuraavalle käyttäjälle siistinä.\n\nTuomas ja Samuli vastaavat tilojen laajemmasta siivouksesta. Muuta erillistä ylläpitosiivousta ei ole.\n\nYhteinen tila pysyy viihtyisänä vain, jos jokainen huolehtii omasta osuudestaan."
-    },
-    {
-        "id":  "alcohol",
-        "fi":  "10. Alkoholi ja saunatilat",
-        "bodyFi":  "Simulaattoritila kuuluu toistaiseksi anniskelualueeseen.\n\nOmien alkoholijuomien tuominen ja nauttiminen tilassa on kielletty.\n\nAnniskelualueiden järjestelyjä voidaan muuttaa ravintolaremontin valmistumisen yhteydessä.\n\nSaunavaraukset hoidetaan Tolsan kautta."
-    },
-    {
-        "id":  "surveillance",
-        "fi":  "11. Kameravalvonta",
-        "bodyFi":  "Alueella on kameravalvonta, joka on tällä hetkellä käytössä ulkotiloissa.\n\nValvonnan tarkoituksena on parantaa tilojen turvallisuutta ja ehkäistä väärinkäytöksiä."
-    },
-    {
-        "id":  "trouble",
-        "fi":  "12. Muut ohjeet ja ongelmatilanteet",
-        "bodyFi":  "• Varsinaisen golfsimulaattoripelin tarkemmat käyttöohjeet löytyvät paperisina simulaattoritilasta.\n• Jos kuva puuttuu, kokeile Palauta näytöt.\n• Jos lyönnit eivät rekisteröidy, tarkista pallon sijainti ja tunnistimen valmius. Kokeile Korjaa yhteys.\n• Tarvittaessa voit käynnistää peliohjelmat uudelleen iPadilta. Huomaa, että tämä voi keskeyttää kierroksen.\n• Laitteistoon voidaan tehdä kauden aikana päivityksiä ja lisätä uusia pikatoimintoja.\n• Älä tee omatoimisia muutoksia tietokoneen tai ohjelmistojen asetuksiin, jos et tiedä niiden vaikutusta.\n• Jos laitteisto ei toimi normaalisti, ilmoita ongelmasta ylläpidolle."
-    },
-    {
-        "id":  "stop",
-        "fi":  "13. Pelivuoron päättäminen",
-        "bodyFi":  "Lopeta kierros GSPron omasta pelivalikosta (End Round) ja vahvista. Valitse iPadilla Laitehallinta ja paina Valmiustila. Odota vihreää käynnistyspainiketta. Älä sammuta tietokonetta virtapainikkeesta."
-    },
-    {
-        "id":  "remember",
-        "fi":  "Muista nämä viisi asiaa!",
-        "bodyFi":  "1. Vain puhtaat ja hyväkuntoiset, merkkaamattomat pallot!\n2. Pelioikeus on henkilökohtainen – sitä ei saa lainata!\n3. Pelaa turvallisesti ja omalla vastuullasi!\n4. Siivoa aina omat jälkesi!\n5. Huolehdi yhteisestä laitteistosta ja tiloista!\n\nSimulaattori on yhteinen harrastuspaikkamme. Kun jokainen noudattaa ohjeita ja käyttää laitteistoa huolellisesti, saamme nauttia pelaamisesta koko talvikauden ilman turhia käyttökatkoja.\n\nHyviä pelejä ja onnistuneita lyöntejä!\nLevi Golf"
-    }
+  {
+    "id": "intro",
+    "fi": "Tervetuloa pelaamaan!",
+    "bodyFi": "Simulaattorikausi käynnistyy, ja laitteisto on pääosin käyttövalmiina. Viimeisiä säätöjä ja parannuksia tehdään vielä kauden alussa.\n\nJotta simulaattori pysyy kunnossa ja kaikkien käytettävissä, jokaisen pelaajan tulee noudattaa seuraavia ohjeita.",
+    "en": "Welcome to Levi Golf",
+    "bodyEn": "Please follow these rules to keep the simulator available to everyone."
+  },
+  {
+    "id": "balls",
+    "fi": "1. Pallot ja lyöntikangas – erityisen tärkeää!",
+    "bodyFi": "Merkityillä golfpalloilla pelaaminen on ehdottomasti kielletty!\n\n• Älä käytä palloja, joissa on tussilla tehtyjä merkintöjä. Muste tarttuu lyöntikankaaseen pysyvästi.\n• Älä käytä vanhoja, kuluneita tai likaisia golfpalloja. Ne kuluttavat lyöntikangasta huomattavasti.\n• Käytä puhtaita, hyväkuntoisia ja mieluiten uusia golfpalloja.\n• Vaihda pallot riittävän usein, sillä simulaattorikäyttö kuluttaa myös niitä.\n• Varmista, että mailojen lavat ovat puhtaat.\n\nJos lyöntikangas rikkoutuu, simulaattori joudutaan sulkemaan kaikilta vähintään viikoksi, kunnes uusi kangas saadaan toimitettua ja asennettua.",
+    "en": "Golf balls and screen",
+    "bodyEn": "Use clean, undamaged, preferably new balls without marker ink. Replace worn balls often and clean your club faces. Ink stains the screen permanently. A torn screen can close the simulator for at least a week."
+  },
+  {
+    "id": "start",
+    "fi": "2. Simulaattorin käynnistäminen",
+    "bodyFi": "Paina iPadin vihreää Käynnistä simulaattori -painiketta kerran. Odota, kunnes GSPro avautuu. Käynnistyminen kestää yleensä noin minuutin.\n\nValitse pelimuoto Pelikuva-välilehdellä tai hiirellä GSProssa. Voit valmistella kierroksen myös Omat valikot -painikkeesta. Älä muuta tietokoneen näyttöasetuksia.",
+    "en": "Starting the simulator",
+    "bodyEn": "Tap the green start button on the iPad once. Wait for GSPro to open, usually about a minute. Choose a mode in Game view or use the mouse in GSPro. You can also prepare a round in Player menus. Leave the computer’s display settings unchanged."
+  },
+  {
+    "id": "player",
+    "fi": "3. Playerin käyttö iPadilla",
+    "bodyFi": "• Laitehallinta näyttää äänten, kameroiden ja näyttöjen säädöt. Pelaamaan avaa Pelikuvan.\n• Pikaohjaus sisältää mailavalinnan, tähtäyksen ja pelitoimintoja. Napauta samaa toimintoa uudelleen sulkeaksesi sen.\n• Pelikuva näyttää GSPron. Pelin aikana voit vaihtaa mailaa, käyttää Pikakomentoja ja kohdistaa lyöntiä kartalla. Lopeta kartan ohjaus painamalla Valmis.\n\nVaihda näkymää yläreunan välilehdillä tai nuolilla. Avaa ohjeet kysymysmerkistä tai Ohjekeskuksesta. Palaa ohjaimeen painamalla Sulje. Pelkän valikon sulkeminen ei lopeta kierrosta.\n\nFINDING BALL tarkoittaa, että tunnistin etsii palloa. Odota READY-ääntä ja varmista, että lyöntialue on vapaa.",
+    "en": "3. Using Player on the iPad",
+    "bodyEn": "Device Management contains audio, camera and display controls. Play opens Game view. Use Quick controls to select clubs and aim. Tap a toggle again to close it. During play you can use the club row, shortcuts and map in Game view. Tap Done to finish adjusting your aim on the map.\n\nUse the tabs or arrows at the top to change views. Open help with ? or Help and return with Close. Closing a menu leaves your round running.\n\nFINDING BALL means the sensor is looking for the ball. Wait for READY and keep the swing area clear."
+  },
+  {
+    "id": "menus",
+    "fi": "4. Valikot, pelaajat ja kenttä",
+    "bodyFi": "Avaa GSPron päävalikko tai kenttävalinta. Valitse Laitehallinnasta Omat valikot. Valitse kenttä, hae 1–4 pelaajaa nimellä ja valitse reiät. Paina Valmistele kierros. Tarkista asetukset ja käynnistä kierros lopuksi GSProssa. Sulje sulkee valikon. Jo aloitettu valmistelu voi jatkua.\n\nVoit tehdä valinnat myös suoraan Pelikuvassa. Vieritä listaa yhdellä sormella. Suurenna kahdella sormella ja nipistä takaisin. Napauta ensin tekstikenttää. Jos näppäimistö ei avaudu, paina Kirjoita. Paina lopuksi Valmis.",
+    "en": "4. Menus, players and course",
+    "bodyEn": "Open the GSPro main menu or course list. In Device Management, open Player menus. Choose the course, find 1–4 players by name and select the holes. Tap Set up round. Check the settings and start the round in GSPro. Closing the menu does not cancel a setup already in progress.\n\nYou can also use GSPro directly in Game view. Swipe with one finger to scroll and pinch with two to zoom. Tap a text field. If the keyboard stays closed, tap Type. Finish with Done."
+  },
+  {
+    "id": "sound",
+    "fi": "5. Äänet ja oma musiikki",
+    "bodyFi": "Säädä GSPron peliääniä ja ProTee Labsin ääniä erikseen iPadin Laitehallinnassa. Pidä READY-ääni kuuluvissa.\n\nOma musiikki pelin aikana\n1. Liity puhelimella LeviGolf_Guest-verkkoon ja kirjaudu My Levi Golfiin hyväksytyllä tunnuksella.\n2. Avaa Musiikki ja valitse AirPlay tai Spotify. Spotify edellyttää Premium-tilausta.\n3. Valitse puhelimen AirPlay- tai Spotifyn laitevalikosta täsmälleen sovelluksen näyttämä Levi Golf -laite. Aloita toisto 90 sekunnin kuluessa.\n4. Säädä musiikin voimakkuutta puhelimesta tai Playeristä. Lopeta valitsemalla Katkaise yhteys.\n\nYhteys kestää enintään kaksi tuntia. Viiden minuutin tauko voi katkaista sen. Voit aloittaa uuden yhteyden itse.",
+    "en": "5. Sound and personal music",
+    "bodyEn": "Adjust GSPro and ProTee Labs separately in Device Management. Keep the READY sound audible.\n\nFor personal music during play, connect your phone to LeviGolf_Guest and sign in to My Levi Golf with an approved account. Open Music, select AirPlay or Spotify Premium and choose the exact Levi Golf device shown in the app from your phone’s AirPlay or Spotify device list. Start playback within 90 seconds.\n\nAdjust volume on your phone or in Player. Choose Disconnect when finished. Each connection lasts up to two hours. Five minutes of silence may end it. You can reconnect yourself."
+  },
+  {
+    "id": "cameras",
+    "fi": "6. Swingikamerat ja pikkunäytöt",
+    "bodyFi": "Valitse Laitehallinta ja paina Swing-kameroiden näkyvyys, kun haluat piilottaa tai palauttaa swingivideot. Pikkunäyttöjen näkyvyys piilottaa tai palauttaa pikkunäyttöjen kuvan.\n\nJos kuva puuttuu edelleen, ota yhteys henkilökuntaan. Älä irrota johtoja tai muuta näyttöasetuksia.",
+    "en": "Swing cameras and monitors",
+    "bodyEn": "Use the swing camera visibility button in Device Management to hide or restore replays. Use the small display visibility button to hide or restore the monitors. If a picture is still missing, contact staff. Leave cables and display settings as they are."
+  },
+  {
+    "id": "safety",
+    "fi": "7. Pelaaminen ja turvallisuus",
+    "bodyFi": "Jokainen pelaa omalla vastuullaan.\n• Varmista ennen lyöntiä, ettei kukaan ole liian lähellä lyöntipaikkaa.\n• Huolehdi, että lyöntisuunta on turvallinen.\n• Älä lyö palloa tarkoituksella muualle kuin lyöntikankaaseen.\n• Odota lyöntitunnistimen valmiutta ennen lyöntiä.\n• Pelaaja voi joutua korvaamaan aiheuttamansa vahingon, esimerkiksi rikkoutuneen ikkunan, jos vahinko johtuu huolimattomuudesta tai ohjeiden vastaisesta toiminnasta.\n• Ilmoita havaitsemistasi vioista ja vahingoista viipymättä.",
+    "en": "Safe play",
+    "bodyEn": "Play at your own risk. Keep everyone clear of the swing area. Aim only at the screen and wait for the sensor to be ready. You may be liable for damage caused by negligence. Report faults or damage immediately."
+  },
+  {
+    "id": "rights",
+    "fi": "8. Pelioikeus on henkilökohtainen",
+    "bodyFi": "Simulaattorin pelioikeutta ei saa lainata eikä luovuttaa toiselle henkilölle.\n• Pelioikeuden haltijan on oltava itse paikalla pelioikeutta käytettäessä.\n• Pelioikeuden haltija vastaa siitä, että hänen mukanaan pelaavat henkilöt noudattavat sääntöjä.\n• Perhe- tai yrityspelioikeuksia ei ole tällä hetkellä käytössä.\n• Mahdollisia erillisiä perhe- ja yrityspelioikeuksia, joissa käyttöoikeus myönnettäisiin nimetyille henkilöille, voidaan harkita myöhemmin.\n• Pelioikeuden väärinkäyttö johtaa pelioikeuden poistamiseen.",
+    "en": "Playing rights",
+    "bodyEn": "Playing rights are personal and non-transferable. The holder must attend and is responsible for guests following the rules. Family and corporate rights are currently unavailable. Misuse results in loss of playing rights."
+  },
+  {
+    "id": "clean",
+    "fi": "9. Siisteys ja tilojen käyttö",
+    "bodyFi": "Jokainen siivoaa omat jälkensä!\n• Vie roskat roskakoreihin.\n• Pyyhi pöydiltä murut, juomaroiskeet ja muut sotkut.\n• Siivousliina löytyy WC-tiloista.\n• Käytettävissä on myös harja sekä tarvittaessa imuri.\n• Jätä tila seuraavalle käyttäjälle siistinä.\n\nYhteinen tila pysyy viihtyisänä vain, jos jokainen huolehtii omasta osuudestaan.",
+    "en": "Keeping the room clean",
+    "bodyEn": "Bin your rubbish and wipe tables after use. Cleaning cloths are in the restroom. A brush and vacuum cleaner are available. Leave the room clean for the next group."
+  },
+  {
+    "id": "alcohol",
+    "fi": "10. Alkoholi ja saunatilat",
+    "bodyFi": "Simulaattoritila kuuluu toistaiseksi anniskelualueeseen.\n\nOmien alkoholijuomien tuominen ja nauttiminen tilassa on kielletty.\n\nAnniskelualueiden järjestelyjä voidaan muuttaa ravintolaremontin valmistumisen yhteydessä.\n\nSaunavaraukset hoidetaan henkilökunnan kautta.",
+    "en": "Alcohol and sauna",
+    "bodyEn": "The room is a licensed area. Bringing or drinking your own alcohol is prohibited. Ask staff about sauna bookings."
+  },
+  {
+    "id": "surveillance",
+    "fi": "11. Kameravalvonta",
+    "bodyFi": "Alueella on kameravalvonta, joka on tällä hetkellä käytössä ulkotiloissa.\n\nValvonnan tarkoituksena on parantaa tilojen turvallisuutta ja ehkäistä väärinkäytöksiä.",
+    "en": "Video surveillance",
+    "bodyEn": "Outdoor cameras help protect the premises and prevent misuse."
+  },
+  {
+    "id": "trouble",
+    "fi": "12. Muut ohjeet ja ongelmatilanteet",
+    "bodyFi": "• Jos Player ei reagoi, avaa ⋯ ja valitse Päivitä ohjain. Tämä ei lopeta kierrosta.\n• Jos lyönti ei rekisteröidy, tarkista pallon paikka ja odota READY-ääntä. Valitse tarvittaessa Laitehallinta → Korjaa yhteydet. Lue tulos ja paina Sulje.\n• Jos kuva puuttuu, tarkista pikkunäyttöjen näkyvyys. Jos ongelma jatkuu, keskeytä pelaaminen ja ilmoita henkilökunnalle.\n• Pelin uudelleenkäynnistys voi keskeyttää kierroksen. Älä muuta tietokoneen asetuksia.",
+    "en": "Troubleshooting",
+    "bodyEn": "If Player stops responding, choose ⋯ → Refresh controller. This leaves the round running. For missing shots, check ball position and wait for READY. Use Device Management → Repair connections, read the result, then tap Close. Check monitor visibility if a picture is missing. If problems continue, stop playing and contact staff. Restarting the game may interrupt a round. Leave computer settings unchanged."
+  },
+  {
+    "id": "stop",
+    "fi": "13. Pelivuoron päättäminen",
+    "bodyFi": "1. Jos käytät My Levi Golfia, päätä mahdollinen lyöntien tallennus ja katkaise musiikki.\n2. Valitse GSProssa End Round ja vahvista. Voit myös käyttää Playerin ⋯-valikon Lopeta kierros -toimintoa. Varmista GSProsta, että kierros päättyi.\n3. Siirry Laitehallintaan ja paina Valmiustila. Vahvista ja odota vihreää käynnistyspainiketta. Älä sammuta tietokonetta virtapainikkeesta.",
+    "en": "Ending your session",
+    "bodyEn": "Finish any shot recording and disconnect music in My Levi Golf. Select End Round in GSPro and confirm, or use End round from the ⋯ menu in Player. Check that the round has ended in GSPro. Then open Device Management, choose Standby, confirm and wait for the green start button. Do not switch off the computer."
+  },
+  {
+    "id": "remember",
+    "fi": "Muista nämä viisi asiaa!",
+    "bodyFi": "1. Vain puhtaat ja hyväkuntoiset, merkkaamattomat pallot!\n2. Pelioikeus on henkilökohtainen – sitä ei saa lainata!\n3. Pelaa turvallisesti ja omalla vastuullasi!\n4. Siivoa aina omat jälkesi!\n5. Huolehdi yhteisestä laitteistosta ja tiloista!\n\nSimulaattori on yhteinen harrastuspaikkamme. Kun jokainen noudattaa ohjeita ja käyttää laitteistoa huolellisesti, saamme nauttia pelaamisesta koko talvikauden ilman turhia käyttökatkoja.\n\nHyviä pelejä ja onnistuneita lyöntejä!\nLevi Golf",
+    "en": "Five things to remember",
+    "bodyEn": "1. Use clean, unmarked balls in good condition.\n2. Never lend your playing rights.\n3. Play safely and at your own risk.\n4. Clean up after yourself.\n5. Take care of the equipment and room.\n\nEnjoy your game!"
+  }
 ]
